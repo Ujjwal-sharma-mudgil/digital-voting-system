@@ -46,3 +46,5 @@ digital-voting-system/
 
 ```bash
 pip install mysql-connector-python
+## final project file
+https://docs.google.com/document/d/1ESyQR71zIf1S8KhDZOgakse9tgfFv5Cn/edit?usp=sharing&ouid=110540834345414434643&rtpof=true&sd=true
