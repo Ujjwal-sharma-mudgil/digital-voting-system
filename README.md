@@ -44,11 +44,6 @@ digital-voting-system/
 
 *(Note: If you end up naming your Python
 
-## final project file
-### docx
-https://docs.google.com/document/d/1ESyQR71zIf1S8KhDZOgakse9tgfFv5Cn/edit?usp=sharing&ouid=110540834345414434643&rtpof=true&sd=true
-### pdf
-https://drive.google.com/file/d/1GDHkHwrRjoa_eO7sr7uLgb_dbZ33WIa9/view?usp=sharing
 
 
 ```bash
